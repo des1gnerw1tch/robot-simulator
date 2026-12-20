@@ -1,5 +1,12 @@
 {
   "dependencies": {
+    "com.des1gnerw1tch.m2mqttunity": {
+      "version": "https://github.com/des1gnerw1tch/M2MqttUnity.git?path=/Packages/com.des1gnerw1tch.m2mqttunity#v1.0.0",
+      "depth": 0,
+      "source": "git",
+      "dependencies": {},
+      "hash": "940c39049992e463457c4b72d266e73deb3f5d5e"
+    },
     "com.unity.ai.navigation": {
       "version": "2.0.10",
       "depth": 0,
